@@ -43,6 +43,6 @@ bookStoreServer.listen(PORT,()=>{
 })
 
 bookStoreServer.get("/",(req,res)=>{
-    res.status(200).send("<h1>Server started......</h1>")
+    res.status(200).send("<h1>Bookstore Server started......</h1>")
 })
 
